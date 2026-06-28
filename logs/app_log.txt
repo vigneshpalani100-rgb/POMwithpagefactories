@@ -1,0 +1,40 @@
+2026-06-28 12:36:20 INFO  base.TestBase - Appium Server Started
+2026-06-28 12:36:29 INFO  base.TestBase - Android Driver Created
+2026-06-28 12:36:40 INFO  base.TestBase - Driver Closed
+2026-06-28 12:36:40 INFO  base.TestBase - Appium Server Stopped
+2026-06-28 14:37:15 INFO  base.TestBase - Appium Server Started
+2026-06-28 14:37:28 INFO  base.TestBase - Android Driver Created
+2026-06-28 14:37:38 INFO  base.TestBase - Driver Closed
+2026-06-28 14:37:38 INFO  base.TestBase - Appium Server Stopped
+2026-06-28 14:37:44 INFO  base.TestBase - Appium Server Started
+2026-06-28 14:37:52 INFO  base.TestBase - Android Driver Created
+2026-06-28 14:38:12 INFO  base.TestBase - Driver Closed
+2026-06-28 14:38:12 INFO  base.TestBase - Appium Server Stopped
+2026-06-28 14:43:25 INFO  base.TestBase - Appium Server Started
+2026-06-28 14:43:34 INFO  base.TestBase - Android Driver Created
+2026-06-28 14:43:43 INFO  base.TestBase - Driver Closed
+2026-06-28 14:43:43 INFO  base.TestBase - Appium Server Stopped
+2026-06-28 14:43:49 INFO  base.TestBase - Appium Server Started
+2026-06-28 14:43:56 INFO  base.TestBase - Android Driver Created
+2026-06-28 14:44:16 INFO  base.TestBase - Driver Closed
+2026-06-28 14:44:16 INFO  base.TestBase - Appium Server Stopped
+2026-06-28 14:51:38 INFO  base.TestBase - Appium Server Started
+2026-06-28 14:51:47 INFO  base.TestBase - Android Driver Created
+2026-06-28 14:51:57 INFO  base.TestBase - Driver Closed
+2026-06-28 14:51:57 INFO  base.TestBase - Appium Server Stopped
+2026-06-28 14:52:03 INFO  base.TestBase - Appium Server Started
+2026-06-28 14:52:11 INFO  base.TestBase - Android Driver Created
+2026-06-28 14:52:27 INFO  base.TestBase - Driver Closed
+2026-06-28 14:52:27 INFO  base.TestBase - Appium Server Stopped
+2026-06-28 15:46:40 INFO  base.TestBase - Appium Server Started
+2026-06-28 15:46:52 INFO  base.TestBase - Android Driver Created
+2026-06-28 15:47:19 INFO  base.TestBase - Driver Closed
+2026-06-28 15:47:19 INFO  base.TestBase - Appium Server Stopped
+2026-06-28 16:25:07 INFO  base.TestBase - Appium Server Started
+2026-06-28 16:25:14 INFO  base.TestBase - Android Driver Created
+2026-06-28 16:25:36 INFO  base.TestBase - Driver Closed
+2026-06-28 16:25:36 INFO  base.TestBase - Appium Server Stopped
+2026-06-28 16:28:43 INFO  base.TestBase - Appium Server Started
+2026-06-28 16:28:49 INFO  base.TestBase - Android Driver Created
+2026-06-28 16:29:17 INFO  base.TestBase - Driver Closed
+2026-06-28 16:29:17 INFO  base.TestBase - Appium Server Stopped
