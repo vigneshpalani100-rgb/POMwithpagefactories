@@ -13,6 +13,7 @@ import org.openqa.selenium.TakesScreenshot;
 import io.appium.java_client.android.AndroidDriver;
 import utilities.AppiumServer;
 import utilities.CommonUtils;
+import utilities.DriverManager;
 
 public class TestBase {
 
@@ -39,21 +40,25 @@ public class TestBase {
 
 	    public void setUp() {
 
-	        if (driver == null) {
-
+//	        if (driver == null) {
+	    	
+	    	if (DriverManager.getDriver() == null) {
 	            AppiumServer.start();
 
-	            log.info("Appium Server Started");
-
-	            if (LOAD_PROPERTY_FILE.startsWith("Android")) {
+            log.info("Appium Server Started");
+//
+//	            if (LOAD_PROPERTY_FILE.startsWith("Android")) {
 
 	                CommonUtils.loadAndroidProperties(LOAD_PROPERTY_FILE);
 
 	                driver = CommonUtils.getAndroidDriver();
+	                DriverManager.setDriver(driver);
 
 	                log.info("Android Driver Created");
 
-	            }
+	            } else {
+
+	                driver = DriverManager.getDriver();
 
 	        }
 
@@ -61,29 +66,20 @@ public class TestBase {
 
 	    public void quit() {
 
-	        try {
-
-	            Thread.sleep(3000);
-
-	        } catch (InterruptedException e) {
-
-	            Thread.currentThread().interrupt();
-
-	        }
-
 	        if (driver != null) {
 
 	            driver.quit();
 
-	            log.info("Driver Closed");
+	            driver = null;          // Reset driver reference
 
+	            DriverManager.unload(); // Remove ThreadLocal driver
+
+	            log.info("Driver Closed");
 	        }
 
 	        AppiumServer.stop();
 
 	        log.info("Appium Server Stopped");
-
 	    }
-
 	}
 

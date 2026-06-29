@@ -6,7 +6,10 @@ import java.util.List;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.PageFactory;
 
+import com.aventstack.extentreports.Status;
+
 import base.ScreenBase;
+import extentlisteners.ExtentListeners;
 import io.appium.java_client.AppiumDriver;
 import io.appium.java_client.pagefactory.AndroidFindBy;
 import io.appium.java_client.pagefactory.AppiumFieldDecorator;
@@ -42,7 +45,11 @@ public class ChooseTopicsScreen extends ScreenBase {
         for (int i = 0; i < count; i++) {
 
             topics.get(i).click();
-
+            if (ExtentListeners.testReport.get() != null) {
+                ExtentListeners.testReport.get().log(
+                        Status.INFO,
+                        "Selecting topic : " + topics.get(i).getText());
+            }
         }
 
         return this;

@@ -1,21 +1,86 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="3" passed="2" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-06-28T16:28:39 IST" name="Suite" finished-at="2026-06-28T16:29:17 IST" duration-ms="38443">
+  <suite started-at="2026-06-29T12:43:36 IST" name="Suite" finished-at="2026-06-29T12:44:53 IST" duration-ms="77274">
     <groups>
     </groups>
-    <test started-at="2026-06-28T16:28:39 IST" name="Title Section Test" finished-at="2026-06-28T16:29:17 IST" duration-ms="38443">
-      <class name="testcases.TitleSectionTest">
-        <test-method is-config="true" signature="init()[pri:0, instance:testcases.TitleSectionTest@5b67bb7e]" started-at="2026-06-28T16:28:39 IST" name="init" finished-at="2026-06-28T16:28:49 IST" duration-ms="10870" status="PASS">
+    <test started-at="2026-06-29T12:43:36 IST" name="FlipboardLoginTest" finished-at="2026-06-29T12:44:14 IST" duration-ms="38436">
+      <class name="testcases.FlipboardLoginTest">
+        <test-method is-config="true" signature="init()[pri:0, instance:testcases.FlipboardLoginTest@4bc28c33]" started-at="2026-06-29T12:43:36 IST" name="init" finished-at="2026-06-29T12:43:51 IST" duration-ms="15657" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- init -->
-        <test-method signature="validateTitle()[pri:0, instance:testcases.TitleSectionTest@5b67bb7e]" started-at="2026-06-28T16:28:49 IST" name="validateTitle" finished-at="2026-06-28T16:29:13 IST" duration-ms="23274" status="PASS">
+        <test-method signature="validateGetStartedButton()[pri:1, instance:testcases.FlipboardLoginTest@4bc28c33]" started-at="2026-06-29T12:43:51 IST" name="validateGetStartedButton" finished-at="2026-06-29T12:43:52 IST" duration-ms="421" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Failing the test]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Failing the test
+at org.testng.Assert.fail(Assert.java:111)
+at testcases.FlipboardLoginTest.validateGetStartedButton(FlipboardLoginTest.java:37)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateGetStartedButton -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.FlipboardLoginTest@4bc28c33]" started-at="2026-06-29T12:43:52 IST" name="tearDown" finished-at="2026-06-29T12:43:54 IST" duration-ms="1709" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="init()[pri:0, instance:testcases.FlipboardLoginTest@4bc28c33]" started-at="2026-06-29T12:43:54 IST" name="init" finished-at="2026-06-29T12:44:07 IST" duration-ms="13207" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="chooseTopicsTest()[pri:2, instance:testcases.FlipboardLoginTest@4bc28c33]" started-at="2026-06-29T12:44:07 IST" name="chooseTopicsTest" finished-at="2026-06-29T12:44:12 IST" duration-ms="5302" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- chooseTopicsTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.FlipboardLoginTest@4bc28c33]" started-at="2026-06-29T12:44:12 IST" name="tearDown" finished-at="2026-06-29T12:44:14 IST" duration-ms="1723" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.FlipboardLoginTest -->
+    </test> <!-- FlipboardLoginTest -->
+    <test started-at="2026-06-29T12:44:14 IST" name="Title Section Test" finished-at="2026-06-29T12:44:53 IST" duration-ms="38605">
+      <class name="testcases.TitleSectionTest">
+        <test-method is-config="true" signature="init()[pri:0, instance:testcases.TitleSectionTest@73163d48]" started-at="2026-06-29T12:44:14 IST" name="init" finished-at="2026-06-29T12:44:28 IST" duration-ms="13783" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="validateTitle()[pri:0, instance:testcases.TitleSectionTest@73163d48]" started-at="2026-06-29T12:44:28 IST" name="validateTitle" finished-at="2026-06-29T12:44:51 IST" duration-ms="23085" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- validateTitle -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.TitleSectionTest@5b67bb7e]" started-at="2026-06-28T16:29:13 IST" name="tearDown" finished-at="2026-06-28T16:29:17 IST" duration-ms="4257" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.TitleSectionTest@73163d48]" started-at="2026-06-29T12:44:51 IST" name="tearDown" finished-at="2026-06-29T12:44:53 IST" duration-ms="1733" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->

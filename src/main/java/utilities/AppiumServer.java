@@ -13,6 +13,9 @@ public class AppiumServer {
 	
     public static void start() {
 
+    	if (service != null && service.isRunning()) {
+            return;
+        }
         File logDir = new File(System.getProperty("user.dir"), "logs");
 
         if (!logDir.exists()) {

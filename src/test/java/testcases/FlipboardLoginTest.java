@@ -1,7 +1,10 @@
 package testcases;
 
-import org.testng.annotations.AfterTest;
-import org.testng.annotations.BeforeTest;
+import org.testng.Assert;
+import org.testng.annotations.AfterMethod;
+
+import org.testng.annotations.BeforeMethod;
+
 import org.testng.annotations.Test;
 
 import base.TestBase;
@@ -14,7 +17,7 @@ public class FlipboardLoginTest extends TestBase {
 
     private ChooseTopicsScreen topicScreen;
 
-    @BeforeTest
+    @BeforeMethod
 
     public void init() {
 
@@ -31,13 +34,14 @@ public class FlipboardLoginTest extends TestBase {
     public void validateGetStartedButton() {
 
         login.clickGetStartedBtn();
-
+        Assert.fail("Failing the test");
     }
 
     @Test(priority = 2)
 
     public void chooseTopicsTest() {
 
+    	 login.clickGetStartedBtn();
         topicScreen
 
                 .chooseTopics(4)
@@ -46,7 +50,7 @@ public class FlipboardLoginTest extends TestBase {
 
     }
 
-    @AfterTest
+    @AfterMethod(alwaysRun = true)
 
     public void tearDown() {
 

@@ -1,7 +1,7 @@
 package testcases;
 
-import org.testng.annotations.AfterTest;
-import org.testng.annotations.BeforeTest;
+import org.testng.annotations.AfterMethod;
+import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 
 import base.TestBase;
@@ -15,7 +15,7 @@ public class TitleSectionTest extends TestBase {
 
     private HomeScreen home;
 
-    @BeforeTest
+    @BeforeMethod
     public void init() {
 
         setUp();
@@ -43,7 +43,7 @@ public class TitleSectionTest extends TestBase {
         // .skipLogin();
 
         home.gotoTitleSection(2);
-        takeScreenshot();
+//        takeScreenshot();
         
         try {
 			Thread.sleep(3000);
@@ -63,7 +63,7 @@ public class TitleSectionTest extends TestBase {
 
     }
 
-    @AfterTest
+    @AfterMethod(alwaysRun = true)
     public void tearDown() {
 
         quit();
